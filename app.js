@@ -1,0 +1,1 @@
+const button=document.querySelector("#change-message");const welcome=document.querySelector("#welcome");button.addEventListener("click",()=>{welcome.textContent="Your change is now running in the Student Portal!";});
